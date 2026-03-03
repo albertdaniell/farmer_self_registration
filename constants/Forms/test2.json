@@ -1,0 +1,491 @@
+content: [
+  {
+    type: 'select',
+    label: 'Does the household currently keep any Oxen?',
+    value: null,
+    required: true,
+    mode: 'dropdown',
+    options: [
+      {
+        name: 'Yes',
+        value: 'Yes',
+      },
+      {
+        name: 'No',
+        value: 'No',
+      },
+    ],
+  },
+  {
+    type: 'select',
+    label: 'county',
+    value: null,
+    required: true,
+    name: 'county',
+    options: [
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453a0',
+        },
+        county_id: 30,
+        name: 'BARINGO',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453a1',
+        },
+        county_id: 36,
+        name: 'BOMET',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453a2',
+        },
+        county_id: 39,
+        name: 'BUNGOMA',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453a3',
+        },
+        county_id: 40,
+        name: 'BUSIA',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453a4',
+        },
+        county_id: 28,
+        name: 'ELGEYO MARAKWET',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453a5',
+        },
+        county_id: 14,
+        name: 'EMBU',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453a6',
+        },
+        county_id: 7,
+        name: 'GARISSA',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453a7',
+        },
+        county_id: 43,
+        name: 'HOMABAY',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453a8',
+        },
+        county_id: 11,
+        name: 'ISIOLO',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453a9',
+        },
+        county_id: 34,
+        name: 'KAJIADO',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453aa',
+        },
+        county_id: 37,
+        name: 'KAKAMEGA',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453ab',
+        },
+        county_id: 35,
+        name: 'KERICHO',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453ac',
+        },
+        county_id: 22,
+        name: 'KIAMBU',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453ad',
+        },
+        county_id: 3,
+        name: 'KILIFI',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453ae',
+        },
+        county_id: 20,
+        name: 'KIRINYAGA',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453af',
+        },
+        county_id: 45,
+        name: 'KISII',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453b0',
+        },
+        county_id: 42,
+        name: 'KISUMU',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453b1',
+        },
+        county_id: 15,
+        name: 'KITUI',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453b2',
+        },
+        county_id: 2,
+        name: 'KWALE',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453b3',
+        },
+        county_id: 31,
+        name: 'LAIKIPIA',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453b4',
+        },
+        county_id: 5,
+        name: 'LAMU',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453b5',
+        },
+        county_id: 16,
+        name: 'MACHAKOS',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453b6',
+        },
+        county_id: 17,
+        name: 'MAKUENI',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453b7',
+        },
+        county_id: 9,
+        name: 'MANDERA',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453b8',
+        },
+        county_id: 10,
+        name: 'MARSABIT',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453b9',
+        },
+        county_id: 12,
+        name: 'MERU',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453ba',
+        },
+        county_id: 44,
+        name: 'MIGORI',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453bb',
+        },
+        county_id: 1,
+        name: 'MOMBASA',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453bc',
+        },
+        county_id: 21,
+        name: 'MURANGA',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453bd',
+        },
+        county_id: 47,
+        name: 'NAIROBI',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453be',
+        },
+        county_id: 32,
+        name: 'NAKURU',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453bf',
+        },
+        county_id: 29,
+        name: 'NANDI',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453c0',
+        },
+        county_id: 33,
+        name: 'NAROK',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453c1',
+        },
+        county_id: 46,
+        name: 'NYAMIRA',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453c2',
+        },
+        county_id: 18,
+        name: 'NYANDARUA',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453c3',
+        },
+        county_id: 19,
+        name: 'NYERI',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453c4',
+        },
+        county_id: 25,
+        name: 'SAMBURU',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453c5',
+        },
+        county_id: 41,
+        name: 'SIAYA',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453c6',
+        },
+        county_id: 6,
+        name: 'TAITA TAVETA',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453c7',
+        },
+        county_id: 4,
+        name: 'TANA RIVER',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453c8',
+        },
+        county_id: 13,
+        name: 'THARAKA-NITHI',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453c9',
+        },
+        county_id: 26,
+        name: 'TRANSZOIA',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453ca',
+        },
+        county_id: 23,
+        name: 'TURKANA',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453cb',
+        },
+        county_id: 27,
+        name: 'UASIN GISHU',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453cc',
+        },
+        county_id: 38,
+        name: 'VIHIGA',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453cd',
+        },
+        county_id: 8,
+        name: 'WAJIR',
+      },
+      {
+        _id: {
+          $oid: '6734b16b5b3e453357f453ce',
+        },
+        county_id: 24,
+        name: 'WEST POKOT',
+      },
+    ],
+  },
+  {
+    type: 'text',
+    name: 'ox_number',
+    value: null,
+    required: true,
+    label:
+      'How many Oxen(s) is the household currently keeping in county {…}?',
+    keyboardType: 'numeric',
+  },
+  {
+    type: 'multi_select',
+    name: 'feeds',
+    value: null,
+    required: true,
+    label:
+      'Which type of feeds is the household using in sheep production?',
+    selected: [],
+    options: [
+      {name: 'Pasture', value: 'Pasture'},
+      {name: 'Silage', value: 'Silage'},
+      {name: 'Hay', value: 'Hay'},
+      {name: 'Crop residues', value: 'Crop residues'},
+      {name: 'Fodder', value: 'Fodder'},
+      {name: 'Calf pellets', value: 'Calf pellets'},
+      {name: 'Dairy meal', value: 'Dairy meal'},
+      {name: 'Wheat bran', value: 'Wheat bran'},
+      {name: 'Maize germ', value: 'Maize germ'},
+      {name: 'Cotton seed cake', value: 'Cotton seed cake'},
+      {name: 'Sunflower cake', value: 'Sunflower cake'},
+      {name: 'Brewer’s waste', value: 'Brewer’s waste'},
+      {name: 'Molasses', value: 'Molasses'},
+      {name: 'Fish meal', value: 'Fish meal'},
+      {name: 'Cassava', value: 'Cassava'},
+      {name: 'Soyabean', value: 'Soyabean'},
+      {name: 'Urban wastes and garbage', value: 'Urban wastes and garbage'},
+      {name: 'Vitamins', value: 'Vitamins'},
+      {name: 'Amino acids', value: 'Amino acids'},
+      {name: 'Minerals', value: 'Minerals'},
+    ],
+  },
+  {
+    type: 'select',
+    name: 'source_sheep_feed',
+    value: null,
+    required: true,
+    label: 'What is the MAIN source of the sheep feed?',
+    options: [
+      {name: 'Own farm', value: 'Own farm'},
+      {name: 'Communal Grazing', value: 'Communal Grazing'},
+      {
+        name: 'Purchased from agrodealers',
+        value: 'Purchased from agrodealers',
+      },
+      {
+        name: 'Purchased from other farmers',
+        value: 'Purchased from other farmers',
+      },
+      {name: 'Government Subsidy', value: 'Government Subsidy'},
+      {
+        name: 'Donation from other agencies',
+        value: 'Donation from other agencies',
+      },
+      {name: 'Other (Specify)', value: 'Other (Specify)'},
+    ],
+  },
+  {
+    type: 'select',
+    name: 'use_any_breeding_services',
+    value: null,
+    required: true,
+    label:
+      'Does the household use any breeding services in sheep production?',
+    options: [
+      {name: 'Yes', value: 'Yes'},
+      {name: 'No', value: 'No'},
+    ],
+  },
+  {
+    type: 'select',
+    name: 'breeding_methods',
+    value: null,
+    required: true,
+    label:
+      'What breeding methods does the household use in sheep production?',
+    options: [
+      {name: 'Natural', value: 'Natural'},
+      {
+        name: 'Assisted Reproductive Technologies',
+        value: 'Assisted Reproductive Technologies',
+      },
+      {
+        name: 'Artificial Insemination (AI)',
+        value: 'Artificial Insemination (AI)',
+      },
+      {name: 'Use of Homones', value: 'Use of Homones'},
+      {name: 'Embryo Transfer', value: 'Embryo Transfer'},
+      {name: 'Sexed Semen', value: 'Sexed Semen'},
+      {name: 'Other (Specify)', value: 'Other (Specify)'},
+    ],
+  },
+  {
+    type: 'select',
+    name: 'breeding_methods',
+    value: null,
+    required: true,
+    label:
+      'What is the MAIN source of the breeding service(s) used in sheep production?',
+    options: [
+      {name: 'Government', value: 'Government'},
+      {name: 'Private providers', value: 'Private providers'},
+      {
+        name: 'Community driven services',
+        value: 'Community driven services',
+      },
+      {name: 'Other farmers', value: 'Other farmers'},
+      {name: 'Other (Specify)', value: 'Other (Specify)'},
+    ],
+  },
+  {
+    type: 'select',
+    name: 'purpose_for_sheep',
+    value: null,
+    required: true,
+    label: 'What is the main purpose of keeping sheep?',
+    options: [
+      {name: 'Local market Sale', value: 'Local market Sale'},
+      {name: 'Export market', value: 'Export market'},
+      {name: 'Meat consumption', value: 'Meat consumption'},
+      {name: 'Draught', value: 'Draught'},
+      {name: 'Tourism', value: 'Tourism'},
+      {name: 'Socio-cultural', value: 'Socio-cultural'},
+      {name: 'Milk consumption', value: 'Milk consumption'},
+    ],
+  },
+]

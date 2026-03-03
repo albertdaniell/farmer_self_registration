@@ -1,0 +1,656 @@
+let NEW_SHEEP_FORM = {
+  name: 'Sheep',
+  herd_structure: [],
+
+  heading: 'SECTION FC: SHEEP',
+  content: [
+    {
+      required: true,
+
+      type: 'select',
+      name: 'sheep_production_system',
+      label:
+        'What is the MAIN type of livestock production system practised by the household in keeping Sheep?',
+      value: [],
+      options: [
+        {
+          name: 'sheep_production_system_ranching',
+          value: 'Ranching',
+          code: '01',
+          uuid: 'Sheep Production System Ranching',
+        },
+        {
+          name: 'sheep_production_system_communal_grazing',
+          value: 'Communal Grazing',
+          code: '02',
+          uuid: 'Sheep Production System Communal Grazing',
+        },
+        {
+          name: 'sheep_production_system_pastoral',
+          value: 'Pastoral',
+          code: '03',
+          uuid: 'Sheep Production System Pastoral',
+        },
+        {
+          name: 'sheep_production_system_rotational_grazing_paddocking',
+          value: 'Rotational grazing  (paddocking)',
+          code: '04',
+          uuid: 'Sheep Production System Rotational grazing  (paddocking)',
+        },
+        {
+          name: 'sheep_production_system_open_grazing',
+          value: 'Open Grazing',
+          code: '05',
+          uuid: 'Sheep Production System Open Grazing',
+        },
+        {
+          name: 'sheep_production_system_tethering',
+          value: 'Tethering',
+          code: '06',
+          uuid: 'Sheep Production System Tethering',
+        },
+      ],
+    },
+    {
+      type: 'multi_select',
+      name: 'type_of_feeds_in_sheep_production',
+      required: true,
+      label: 'Which type of feeds is the household using in Sheep production?',
+      value: [],
+      options: [
+        {
+          name: 'type_of_feed_pasture',
+          value: 'Pasture',
+          code: '01',
+          category: 'Forages/roughages',
+          uuid: 'type_of_feed_pasture',
+        },
+        {
+          name: 'type_of_feed_silage',
+          value: 'Silage',
+          code: '02',
+          category: 'Forages/roughages',
+          uuid: 'type_of_feed_silage',
+        },
+        {
+          name: 'type_of_feed_hay',
+          value: 'Hay',
+          code: '03',
+          category: 'Forages/roughages',
+          uuid: 'type_of_feed_hay',
+        },
+        {
+          name: 'type_of_feed_crop_residues',
+          value: 'Crop residues',
+          code: '04',
+          category: 'Forages/roughages',
+          uuid: 'type_of_feed_crop_residues',
+        },
+        {
+          name: 'type_of_feed_wheat_bran',
+          value: 'Wheat bran',
+          code: '05',
+          category: 'Agro-industrial by-products/concentrate components',
+          uuid: 'type_of_feed_wheat_bran',
+        },
+        {
+          name: 'type_of_feed_maize_germ',
+          value: 'Maize germ',
+          code: '06',
+          category: 'Agro-industrial by-products/concentrate components',
+          uuid: 'type_of_feed_maize_germ',
+        },
+        {
+          name: 'type_of_feed_cotton_seed_cake',
+          value: 'Cotton seed cake',
+          code: '07',
+          category: 'Agro-industrial by-products/concentrate components',
+          uuid: 'type_of_feed_cotton_seed_cake',
+        },
+        {
+          name: 'type_of_feed_sunflower_cake',
+          value: 'Sunflower cake',
+          code: '08',
+          category: 'Agro-industrial by-products/concentrate components',
+          uuid: 'type_of_feed_sunflower_cake',
+        },
+        {
+          name: 'type_of_feed_molasses',
+          value: 'Molasses',
+          code: '09',
+          category: 'Agro-industrial by-products/concentrate components',
+          uuid: 'type_of_feed_molasses',
+        },
+        {
+          name: 'type_of_feed_urban_wastes_and_garbage',
+          value: 'Urban wastes and garbage',
+          code: '10',
+          category: 'Agro-industrial by-products/concentrate components',
+          uuid: 'type_of_feed_urban_wastes_and_garbage',
+        },
+        {
+          name: 'type_of_feed_vitamins',
+          value: 'Vitamins',
+          code: '11',
+          category: 'Supplements/additives',
+          uuid: 'type_of_feed_vitamins',
+        },
+        {
+          name: 'type_of_feed_amino_acids',
+          value: 'Amino acids',
+          code: '12',
+          category: 'Supplements/additives',
+          uuid: 'type_of_feed_amino_acids',
+        },
+        {
+          name: 'type_of_feed_minerals',
+          value: 'Minerals',
+          code: '13',
+          category: 'Supplements/additives',
+          uuid: 'type_of_feed_minerals',
+        },
+      ],
+    },
+    {
+      type: 'radio',
+      name: 'main_source_of_sheep_feed',
+      required: true,
+      label: 'What is the MAIN source of the sheep feed?',
+      value: [],
+      options: [
+        {
+          name: 'main_source_of_sheep_feed_own_farm',
+          value: 'Own farm',
+          code: '01',
+          uuid: 'source_feed_01',
+          parallel_uuid: [
+            'source_feed_02',
+            'source_feed_03',
+            'source_feed_04',
+            'source_feed_05',
+            'source_feed_06',
+            'source_feed_07',
+          ],
+          questions: [
+            {
+              type: 'multi_select',
+              name: 'types_of_on_farm_forages_in_sheep_production',
+              label:
+                'Which types of on-farm forages does the household produce in sheep production?',
+              value: [],
+              options: [
+                {
+                  name: 'sheep_forages_natural_pastures',
+                  value: 'Natural Pastures',
+                  code: '01',
+                  uuid: 'sheep Forages Natural Pastures',
+                  questions: [
+                    {
+                      type: 'text',
+                      name: 'acres_under_sheep_forage_natural_pastures',
+                      label:
+                        'What is the area in acres under natural pastures forage produced?',
+                      value: 0,
+                      keyboardType: 'numeric',
+                    },
+                  ],
+                },
+                {
+                  name: 'sheep_forages_improved_pastures',
+                  value: 'Improved Pastures',
+                  code: '02',
+                  uuid: 'sheep Forages Improved Pastures',
+                  questions: [
+                    {
+                      type: 'text',
+                      name: 'acres_under_sheep_forage_improved_pastures',
+                      label:
+                        'What is the area in acres under improved pastures forage produced?',
+                      value: 0,
+                      keyboardType: 'numeric',
+                    },
+                  ],
+                },
+                {
+                  name: 'sheep_forages_crop_based_fodder',
+                  value: 'Crop Based Fodder',
+                  code: '03',
+                  uuid: 'sheep Forages Crop Based Fodder',
+                  questions: [
+                    {
+                      type: 'text',
+                      name: 'acres_under_sheep_forage_crop_based_fodder',
+                      label:
+                        'What is the area in acres under crop based fodder forage produced?',
+                      value: 0,
+                      keyboardType: 'numeric',
+                    },
+                  ],
+                },
+                {
+                  name: 'sheep_forages_non_crop_fodder',
+                  value: 'Non Crop Fodder',
+                  code: '03',
+                  uuid: 'sheep Forages Non Crop Fodder',
+                  questions: [
+                    {
+                      type: 'text',
+                      name: 'acres_under_sheep_forage_non_crop_fodder',
+                      label:
+                        'What is the area in acres under non crop fodder forage produced?',
+                      value: 0,
+                      keyboardType: 'numeric',
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+        {
+          name: 'main_source_of_sheep_feed_communal_grazing',
+          value: 'Communal Grazing',
+          code: '02',
+          uuid: 'source_feed_02',
+          parallel_uuid: [
+            'source_feed_01',
+            'source_feed_03',
+            'source_feed_04',
+            'source_feed_05',
+            'source_feed_06',
+            'source_feed_07',
+          ],
+          questions: [],
+        },
+        {
+          name: 'main_source_of_sheep_feed_purchased_from_agrodealers',
+          value: 'Purchased from agrodealers',
+          code: '03',
+          uuid: 'source_feed_03',
+          parallel_uuid: [
+            'source_feed_01',
+            'source_feed_02',
+            'source_feed_04',
+            'source_feed_05',
+            'source_feed_06',
+            'source_feed_07',
+          ],
+        },
+        {
+          name: 'main_source_of_sheep_feed_purchased_from_other_farmers',
+          value: 'Purchased from other farmers',
+          code: '04',
+          uuid: 'Purchased from other farmers',
+          uid: 'source_feed_04',
+          parallel_uuid: [
+            'source_feed_01',
+            'source_feed_02',
+            'source_feed_03',
+            'source_feed_05',
+            'source_feed_06',
+            'source_feed_07',
+          ],
+        },
+        {
+          name: 'main_source_of_sheep_feed_government_subsidy',
+          value: 'Government Subsidy',
+          code: '05',
+
+          uuid: 'source_feed_05',
+          parallel_uuid: [
+            'source_feed_01',
+            'source_feed_02',
+            'source_feed_03',
+            'source_feed_04',
+            'source_feed_06',
+            'source_feed_07',
+          ],
+        },
+        {
+          name: 'main_source_of_sheep_feed_donation_from_other_agencies',
+          value: 'Donation from other agencies',
+          code: '06',
+          uuid: 'source_feed_06',
+          parallel_uuid: [
+            'source_feed_01',
+            'source_feed_02',
+            'source_feed_03',
+            'source_feed_04',
+            'source_feed_05',
+            'source_feed_07',
+          ],
+        },
+        {
+          name: 'main_source_of_sheep_feed_other_specify',
+          value: 'Other(Specify)',
+          code: '07',
+          uuid: 'source_feed_07',
+          parallel_uuid: [
+            'source_feed_01',
+            'source_feed_02',
+            'source_feed_03',
+            'source_feed_04',
+            'source_feed_05',
+            'source_feed_06',
+          ],
+          questions: [
+            {
+              type: 'text',
+              name: 'other_sheep_feed_source',
+              label: 'What other sheep feed source do you have?',
+              value: '',
+            },
+          ],
+        },
+      ],
+    },
+    {
+      type: 'radio',
+      name: 'use_sheep_production_breeding_services',
+      required: true,
+      label:
+        'Does the household use any breeding services in sheep production?',
+      value: [],
+      options: [
+        {
+          name: 'use_sheep_production_breeding_services_yes',
+          value: 'Yes',
+          code: '01',
+          uuid: 'Use of Sheep Production Breeding Services Yes',
+          parallel_uuid: ['Use of sheep Production Breeding Services No'],
+          questions: [
+            {
+              type: 'multi_select',
+              name: 'breeding_methods_in_sheep_production',
+              label:
+                'What breeding methods does the household use in sheep production?',
+              value: [],
+              options: [
+                {
+                  name: 'breeding_methods_in_sheep_production_natural',
+                  value: 'Natural',
+                  code: '01',
+                  category: 'Natural',
+                  uuid: 'sheep Breeding Method Natural',
+                },
+                {
+                  name: 'breeding_methods_in_sheep_production_ai',
+                  value: 'Artificial Insemination (AI)',
+                  code: '02',
+                  category: 'Assisted Reproductive Technologies',
+                  uuid: 'sheep Breeding Method AI',
+                },
+                {
+                  name: 'breeding_methods_in_sheep_production_use_hormones',
+                  value: 'Use of Hormones',
+                  code: '03',
+                  category: 'Assisted Reproductive Technologies',
+                  uuid: 'sheep Breeding Method Use Hormones',
+                },
+
+                {
+                  name: 'breeding_methods_in_sheep_production_sexed_semen',
+                  value: 'Sexed Semen',
+                  code: '05',
+                  category: 'Assisted Reproductive Technologies',
+                  uuid: 'sheep Breeding Method Sexed Semen',
+                },
+                {
+                  name: 'breeding_methods_in_sheep_production_other',
+                  value: 'Other (Specify)',
+                  code: '06',
+                  category: 'Assisted Reproductive Technologies',
+                  uuid: 'sheep Breeding Method Other',
+                  questions: [
+                    {
+                      type: 'text',
+                      name: 'sheep_breeding_method_other',
+                      label: 'What is the other sheep breeding method used?',
+                      value: '',
+                      keyboardType: 'default',
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              type: 'radio',
+              name: 'sheep_production_breeding_services_source',
+              label:
+                'What is the MAIN source of the breeding service(s) used in sheep production?',
+              value: [],
+              options: [
+                {
+                  name: 'sheep_production_breeding_services_source_govt',
+                  value: 'Government',
+                  code: '01',
+                  uuid: 'sheep Production Breeding Service Source Government',
+                  parallel_uuid: [
+                    'sheep Production Breeding Service Source Private Providers',
+                    'sheep Production Breeding Service Source Community Driven Services',
+                    'sheep Production Breeding Service Source Other Farmers',
+                    'sheep Production Breeding Service Source Other',
+                  ],
+                  //   questions: [
+                  //     {
+                  //       type: 'text',
+                  //       value: 0,
+                  //       name: 'govt_sheep_production_breeding_services',
+                  //       keyboardType: 'numeric',
+                  //       label:
+                  //         'How many Government breeding services have you used?',
+                  //       placeholder: 'Enter number',
+                  //     },
+                  //   ],
+                },
+                {
+                  name: 'sheep_production_breeding_services_source_private_providers',
+                  value: 'Private Providers',
+                  code: '02',
+                  uuid: 'sheep Production Breeding Service Source Private Providers',
+                  parallel_uuid: [
+                    'sheep Production Breeding Service Source Government',
+                    'sheep Production Breeding Service Source Community Driven Services',
+                    'sheep Production Breeding Service Source Other Farmers',
+                    'sheep Production Breeding Service Source Other',
+                  ],
+                  //   questions: [
+                  //     {
+                  //       type: 'text',
+                  //       value: 0,
+                  //       name: 'private_sheep_production_breeding_services',
+                  //       keyboardType: 'numeric',
+                  //       label:
+                  //         'How many Private breeding services have you used?',
+                  //       placeholder: 'Enter number',
+                  //     },
+                  //   ],
+                },
+                {
+                  name: 'sheep_production_breeding_services_source_community_driven_services',
+                  value: 'Community Driven Services',
+                  code: '03',
+                  uuid: 'sheep Production Breeding Service Source Community Driven Services',
+                  parallel_uuid: [
+                    'sheep Production Breeding Service Source Government',
+                    'sheep Production Breeding Service Source Private Providers',
+                    'sheep Production Breeding Service Source Other Farmers',
+                    'sheep Production Breeding Service Source Other',
+                  ],
+                  //   questions: [
+                  //     {
+                  //       type: 'text',
+                  //       value: 0,
+                  //       name: 'community_sheep_production_breeding_services',
+                  //       keyboardType: 'numeric',
+                  //       label:
+                  //         'How many Community-driven breeding services have you used?',
+                  //       placeholder: 'Enter number',
+                  //     },
+                  //   ],
+                },
+                {
+                  value: 'Other (Specify)',
+                  code: '03',
+                  uuid: 'sheep Production Breeding Service Source Other',
+                  parallel_uuid: [
+                    'sheep Production Breeding Service Source Government',
+                    'sheep Production Breeding Service Source Private Providers',
+                    'sheep Production Breeding Service Source Other Farmers',
+                    'sheep Production Breeding Service Source Other',
+                  ],
+                  questions: [
+                    {
+                      type: 'text',
+                      value: '',
+                      name: 'other_breeding_services_source',
+                      label:
+                        'What other breeding service have you used on sheep?',
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+        {
+          name: 'use_sheep_production_breeding_services_no',
+          value: 'No',
+          code: '02',
+          uuid: 'Use of sheep Production Breeding Services No',
+          parallel_uuid: ['Use of sheep Production Breeding Services Yes'],
+        },
+      ],
+    },
+    {
+      type: 'multi_select',
+      required: true,
+      label: 'What is the main purpose of keeping sheep?',
+      value: [],
+      options: [
+        {
+          value: 'Local Market Sale',
+          code: '01',
+          uuid: 'local_market_sale',
+          parallel_uuid: [
+            'export_market',
+            'meat_consumption',
+            'wool_and_hair',
+            'breeding',
+            'training',
+            'ornamental',
+            'other_use',
+          ],
+        },
+        {
+          value: 'Export Market',
+          code: '02',
+          uuid: 'export_market',
+          parallel_uuid: [
+            'local_market_sale',
+            'meat_consumption',
+            'wool_and_hair',
+            'breeding',
+            'training',
+            'ornamental',
+            'other_use',
+          ],
+        },
+        {
+          value: 'Meat Consumption',
+          code: '03',
+          uuid: 'meat_consumption',
+          parallel_uuid: [
+            'local_market_sale',
+            'export_market',
+            'wool_and_hair',
+            'breeding',
+            'training',
+            'ornamental',
+            'other_use',
+          ],
+        },
+        {
+          value: 'Wool and Hair',
+          code: '04',
+          uuid: 'wool_and_hair',
+          parallel_uuid: [
+            'local_market_sale',
+            'export_market',
+            'meat_consumption',
+            'breeding',
+            'training',
+            'ornamental',
+            'other_use',
+          ],
+        },
+        {
+          value: 'Breeding',
+          code: '05',
+          uuid: 'breeding',
+          parallel_uuid: [
+            'local_market_sale',
+            'export_market',
+            'meat_consumption',
+            'wool_and_hair',
+            'training',
+            'ornamental',
+            'other_use',
+          ],
+        },
+        {
+          value: 'Training',
+          code: '06',
+          uuid: 'training',
+          parallel_uuid: [
+            'local_market_sale',
+            'export_market',
+            'meat_consumption',
+            'wool_and_hair',
+            'breeding',
+            'ornamental',
+            'other_use',
+          ],
+        },
+        {
+          value: 'Ornamental',
+          code: '07',
+          uuid: 'ornamental',
+          parallel_uuid: [
+            'local_market_sale',
+            'export_market',
+            'meat_consumption',
+            'wool_and_hair',
+            'breeding',
+            'training',
+            'other_use',
+          ],
+        },
+        {
+          value: 'Other',
+          code: '08',
+          uuid: 'other_use',
+          parallel_uuid: [
+            'local_market_sale',
+            'export_market',
+            'meat_consumption',
+            'wool_and_hair',
+            'breeding',
+            'training',
+            'ornamental',
+          ],
+          questions: [
+            {
+              type: 'text',
+              label: 'What is the other purpose of keeping sheep?',
+              value: '',
+              name: 'other_purpose_sheep',
+            },
+          ],
+        },
+      ],
+    },
+  ],
+};
+
+export {NEW_SHEEP_FORM};

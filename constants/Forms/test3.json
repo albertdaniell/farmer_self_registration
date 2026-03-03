@@ -1,0 +1,2275 @@
+{
+    "_id": {
+      "$oid": "6746c77eb7a77ef07ca37cdc"
+    },
+    "data": [
+      {
+        "name": "Section A",
+        "content": [
+          {
+            "type": "date",
+            "label": "Date",
+            "value": "2024-11-27T06:28:47.113Z",
+            "required": true,
+            "name": "date",
+            "editable": false
+          },
+          {
+            "type": "select",
+            "label": "county",
+            "value": null,
+            "required": true,
+            "name": "county",
+            "options": [
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453a0"
+                },
+                "county_id": 30,
+                "name": "BARINGO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453a1"
+                },
+                "county_id": 36,
+                "name": "BOMET"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453a2"
+                },
+                "county_id": 39,
+                "name": "BUNGOMA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453a3"
+                },
+                "county_id": 40,
+                "name": "BUSIA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453a4"
+                },
+                "county_id": 28,
+                "name": "ELGEYO MARAKWET"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453a5"
+                },
+                "county_id": 14,
+                "name": "EMBU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453a6"
+                },
+                "county_id": 7,
+                "name": "GARISSA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453a7"
+                },
+                "county_id": 43,
+                "name": "HOMABAY"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453a8"
+                },
+                "county_id": 11,
+                "name": "ISIOLO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453a9"
+                },
+                "county_id": 34,
+                "name": "KAJIADO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453aa"
+                },
+                "county_id": 37,
+                "name": "KAKAMEGA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453ab"
+                },
+                "county_id": 35,
+                "name": "KERICHO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453ac"
+                },
+                "county_id": 22,
+                "name": "KIAMBU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453ad"
+                },
+                "county_id": 3,
+                "name": "KILIFI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453ae"
+                },
+                "county_id": 20,
+                "name": "KIRINYAGA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453af"
+                },
+                "county_id": 45,
+                "name": "KISII"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453b0"
+                },
+                "county_id": 42,
+                "name": "KISUMU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453b1"
+                },
+                "county_id": 15,
+                "name": "KITUI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453b2"
+                },
+                "county_id": 2,
+                "name": "KWALE"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453b3"
+                },
+                "county_id": 31,
+                "name": "LAIKIPIA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453b4"
+                },
+                "county_id": 5,
+                "name": "LAMU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453b5"
+                },
+                "county_id": 16,
+                "name": "MACHAKOS"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453b6"
+                },
+                "county_id": 17,
+                "name": "MAKUENI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453b7"
+                },
+                "county_id": 9,
+                "name": "MANDERA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453b8"
+                },
+                "county_id": 10,
+                "name": "MARSABIT"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453b9"
+                },
+                "county_id": 12,
+                "name": "MERU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453ba"
+                },
+                "county_id": 44,
+                "name": "MIGORI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453bb"
+                },
+                "county_id": 1,
+                "name": "MOMBASA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453bc"
+                },
+                "county_id": 21,
+                "name": "MURANGA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453bd"
+                },
+                "county_id": 47,
+                "name": "NAIROBI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453be"
+                },
+                "county_id": 32,
+                "name": "NAKURU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453bf"
+                },
+                "county_id": 29,
+                "name": "NANDI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453c0"
+                },
+                "county_id": 33,
+                "name": "NAROK"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453c1"
+                },
+                "county_id": 46,
+                "name": "NYAMIRA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453c2"
+                },
+                "county_id": 18,
+                "name": "NYANDARUA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453c3"
+                },
+                "county_id": 19,
+                "name": "NYERI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453c4"
+                },
+                "county_id": 25,
+                "name": "SAMBURU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453c5"
+                },
+                "county_id": 41,
+                "name": "SIAYA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453c6"
+                },
+                "county_id": 6,
+                "name": "TAITA TAVETA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453c7"
+                },
+                "county_id": 4,
+                "name": "TANA RIVER"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453c8"
+                },
+                "county_id": 13,
+                "name": "THARAKA-NITHI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453c9"
+                },
+                "county_id": 26,
+                "name": "TRANSZOIA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453ca"
+                },
+                "county_id": 23,
+                "name": "TURKANA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453cb"
+                },
+                "county_id": 27,
+                "name": "UASIN GISHU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453cc"
+                },
+                "county_id": 38,
+                "name": "VIHIGA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453cd"
+                },
+                "county_id": 8,
+                "name": "WAJIR"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b16b5b3e453357f453ce"
+                },
+                "county_id": 24,
+                "name": "WEST POKOT"
+              }
+            ]
+          },
+          {
+            "type": "select",
+            "label": "sub county",
+            "value": null,
+            "required": true,
+            "name": "sub_county",
+            "options": [
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45975"
+                },
+                "subcounty_id": 196,
+                "name": "BARINGO CENTRAL",
+                "county_id": 30,
+                "county": "BARINGO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45976"
+                },
+                "subcounty_id": 197,
+                "name": "BARINGO NORTH",
+                "county_id": 30,
+                "county": "BARINGO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45977"
+                },
+                "subcounty_id": 198,
+                "name": "EAST POKOT",
+                "county_id": 30,
+                "county": "BARINGO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45978"
+                },
+                "subcounty_id": 199,
+                "name": "KOIBATEK",
+                "county_id": 30,
+                "county": "BARINGO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45979"
+                },
+                "subcounty_id": 200,
+                "name": "MARIGAT",
+                "county_id": 30,
+                "county": "BARINGO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f4597a"
+                },
+                "subcounty_id": 201,
+                "name": "MOGOTIO",
+                "county_id": 30,
+                "county": "BARINGO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f4597b"
+                },
+                "subcounty_id": 202,
+                "name": "TIATY EAST",
+                "county_id": 30,
+                "county": "BARINGO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f4597c"
+                },
+                "subcounty_id": 203,
+                "name": "LAKE BARINGO",
+                "county_id": 30,
+                "county": "BARINGO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f4597d"
+                },
+                "subcounty_id": 238,
+                "name": "BOMET EAST",
+                "county_id": 36,
+                "county": "BOMET"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f4597e"
+                },
+                "subcounty_id": 239,
+                "name": "CHEPALUNGU",
+                "county_id": 36,
+                "county": "BOMET"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f4597f"
+                },
+                "subcounty_id": 240,
+                "name": "KONOIN",
+                "county_id": 36,
+                "county": "BOMET"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45980"
+                },
+                "subcounty_id": 241,
+                "name": "SOTIK",
+                "county_id": 36,
+                "county": "BOMET"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45981"
+                },
+                "subcounty_id": 242,
+                "name": "BOMET CENTRAL",
+                "county_id": 36,
+                "county": "BOMET"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45982"
+                },
+                "subcounty_id": 261,
+                "name": "BUMULA",
+                "county_id": 39,
+                "county": "BUNGOMA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45983"
+                },
+                "subcounty_id": 262,
+                "name": "BUNGOMA CENTRAL",
+                "county_id": 39,
+                "county": "BUNGOMA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45984"
+                },
+                "subcounty_id": 263,
+                "name": "BUNGOMA EAST",
+                "county_id": 39,
+                "county": "BUNGOMA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45985"
+                },
+                "subcounty_id": 264,
+                "name": "BUNGOMA NORTH",
+                "county_id": 39,
+                "county": "BUNGOMA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45986"
+                },
+                "subcounty_id": 265,
+                "name": "BUNGOMA SOUTH",
+                "county_id": 39,
+                "county": "BUNGOMA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45987"
+                },
+                "subcounty_id": 266,
+                "name": "CHEPTAIS",
+                "county_id": 39,
+                "county": "BUNGOMA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45988"
+                },
+                "subcounty_id": 267,
+                "name": "KIMILILI",
+                "county_id": 39,
+                "county": "BUNGOMA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45989"
+                },
+                "subcounty_id": 268,
+                "name": "BUNGOMA WEST",
+                "county_id": 39,
+                "county": "BUNGOMA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f4598a"
+                },
+                "subcounty_id": 269,
+                "name": "TONGAREN",
+                "county_id": 39,
+                "county": "BUNGOMA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f4598b"
+                },
+                "subcounty_id": 270,
+                "name": "WEBUYE WEST",
+                "county_id": 39,
+                "county": "BUNGOMA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f4598c"
+                },
+                "subcounty_id": 271,
+                "name": "MT ELGON FOREST",
+                "county_id": 39,
+                "county": "BUNGOMA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f4598d"
+                },
+                "subcounty_id": 272,
+                "name": "BUNYALA",
+                "county_id": 40,
+                "county": "BUSIA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f4598e"
+                },
+                "subcounty_id": 273,
+                "name": "BUSIA",
+                "county_id": 40,
+                "county": "BUSIA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f4598f"
+                },
+                "subcounty_id": 274,
+                "name": "BUTULA",
+                "county_id": 40,
+                "county": "BUSIA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45990"
+                },
+                "subcounty_id": 275,
+                "name": "NAMBALE",
+                "county_id": 40,
+                "county": "BUSIA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45991"
+                },
+                "subcounty_id": 276,
+                "name": "SAMIA",
+                "county_id": 40,
+                "county": "BUSIA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45992"
+                },
+                "subcounty_id": 277,
+                "name": "TESO NORTH",
+                "county_id": 40,
+                "county": "BUSIA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45993"
+                },
+                "subcounty_id": 278,
+                "name": "TESO SOUTH",
+                "county_id": 40,
+                "county": "BUSIA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45994"
+                },
+                "subcounty_id": 186,
+                "name": "KEIYO NORTH",
+                "county_id": 28,
+                "county": "ELGEYO MARAKWET"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45995"
+                },
+                "subcounty_id": 187,
+                "name": "KEIYO SOUTH",
+                "county_id": 28,
+                "county": "ELGEYO MARAKWET"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45996"
+                },
+                "subcounty_id": 188,
+                "name": "MARAKWET EAST",
+                "county_id": 28,
+                "county": "ELGEYO MARAKWET"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45997"
+                },
+                "subcounty_id": 189,
+                "name": "MARAKWET WEST",
+                "county_id": 28,
+                "county": "ELGEYO MARAKWET"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45998"
+                },
+                "subcounty_id": 78,
+                "name": "EMBU EAST",
+                "county_id": 14,
+                "county": "EMBU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45999"
+                },
+                "subcounty_id": 79,
+                "name": "EMBU NORTH",
+                "county_id": 14,
+                "county": "EMBU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f4599a"
+                },
+                "subcounty_id": 80,
+                "name": "EMBU WEST",
+                "county_id": 14,
+                "county": "EMBU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f4599b"
+                },
+                "subcounty_id": 81,
+                "name": "MBEERE SOUTH",
+                "county_id": 14,
+                "county": "EMBU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f4599c"
+                },
+                "subcounty_id": 82,
+                "name": "MBEERE NORTH",
+                "county_id": 14,
+                "county": "EMBU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f4599d"
+                },
+                "subcounty_id": 30,
+                "name": "BALAMBALA",
+                "county_id": 7,
+                "county": "GARISSA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f4599e"
+                },
+                "subcounty_id": 31,
+                "name": "DADAAB",
+                "county_id": 7,
+                "county": "GARISSA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f4599f"
+                },
+                "subcounty_id": 32,
+                "name": "FAFI",
+                "county_id": 7,
+                "county": "GARISSA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459a0"
+                },
+                "subcounty_id": 33,
+                "name": "GARISSA",
+                "county_id": 7,
+                "county": "GARISSA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459a1"
+                },
+                "subcounty_id": 34,
+                "name": "HULUGHO",
+                "county_id": 7,
+                "county": "GARISSA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459a2"
+                },
+                "subcounty_id": 35,
+                "name": "IJARA",
+                "county_id": 7,
+                "county": "GARISSA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459a3"
+                },
+                "subcounty_id": 36,
+                "name": "LAGDERA",
+                "county_id": 7,
+                "county": "GARISSA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459a4"
+                },
+                "subcounty_id": 292,
+                "name": "HOMA BAY",
+                "county_id": 43,
+                "county": "HOMABAY"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459a5"
+                },
+                "subcounty_id": 293,
+                "name": "NDHIWA",
+                "county_id": 43,
+                "county": "HOMABAY"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459a6"
+                },
+                "subcounty_id": 294,
+                "name": "RACHUONYO NORTH",
+                "county_id": 43,
+                "county": "HOMABAY"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459a7"
+                },
+                "subcounty_id": 295,
+                "name": "RACHUONYO EAST",
+                "county_id": 43,
+                "county": "HOMABAY"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459a8"
+                },
+                "subcounty_id": 296,
+                "name": "RACHUONYO SOUTH",
+                "county_id": 43,
+                "county": "HOMABAY"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459a9"
+                },
+                "subcounty_id": 297,
+                "name": "RANGWE",
+                "county_id": 43,
+                "county": "HOMABAY"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459aa"
+                },
+                "subcounty_id": 298,
+                "name": "SUBA NORTH",
+                "county_id": 43,
+                "county": "HOMABAY"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459ab"
+                },
+                "subcounty_id": 299,
+                "name": "SUBA SOUTH",
+                "county_id": 43,
+                "county": "HOMABAY"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459ac"
+                },
+                "subcounty_id": 59,
+                "name": "GARBATULLA",
+                "county_id": 11,
+                "county": "ISIOLO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459ad"
+                },
+                "subcounty_id": 60,
+                "name": "ISIOLO",
+                "county_id": 11,
+                "county": "ISIOLO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459ae"
+                },
+                "subcounty_id": 61,
+                "name": "MERTI",
+                "county_id": 11,
+                "county": "ISIOLO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459af"
+                },
+                "subcounty_id": 226,
+                "name": "ISINYA",
+                "county_id": 34,
+                "county": "KAJIADO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459b0"
+                },
+                "subcounty_id": 227,
+                "name": "KAJIADO CENTRAL",
+                "county_id": 34,
+                "county": "KAJIADO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459b1"
+                },
+                "subcounty_id": 228,
+                "name": "KAJIADO NORTH",
+                "county_id": 34,
+                "county": "KAJIADO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459b2"
+                },
+                "subcounty_id": 229,
+                "name": "KAJIADO WEST",
+                "county_id": 34,
+                "county": "KAJIADO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459b3"
+                },
+                "subcounty_id": 230,
+                "name": "LOITOKITOK",
+                "county_id": 34,
+                "county": "KAJIADO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459b4"
+                },
+                "subcounty_id": 231,
+                "name": "MASHUURU",
+                "county_id": 34,
+                "county": "KAJIADO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459b5"
+                },
+                "subcounty_id": 243,
+                "name": "BUTERE",
+                "county_id": 37,
+                "county": "KAKAMEGA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459b6"
+                },
+                "subcounty_id": 244,
+                "name": "KAKAMEGA CENTRAL",
+                "county_id": 37,
+                "county": "KAKAMEGA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459b7"
+                },
+                "subcounty_id": 245,
+                "name": "KAKAMEGA EAST",
+                "county_id": 37,
+                "county": "KAKAMEGA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459b8"
+                },
+                "subcounty_id": 246,
+                "name": "KAKAMEGA NORTH",
+                "county_id": 37,
+                "county": "KAKAMEGA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459b9"
+                },
+                "subcounty_id": 247,
+                "name": "KAKAMEGA SOUTH",
+                "county_id": 37,
+                "county": "KAKAMEGA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459ba"
+                },
+                "subcounty_id": 248,
+                "name": "KHWISERO",
+                "county_id": 37,
+                "county": "KAKAMEGA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459bb"
+                },
+                "subcounty_id": 249,
+                "name": "LIKUYANI",
+                "county_id": 37,
+                "county": "KAKAMEGA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459bc"
+                },
+                "subcounty_id": 250,
+                "name": "LUGARI",
+                "county_id": 37,
+                "county": "KAKAMEGA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459bd"
+                },
+                "subcounty_id": 251,
+                "name": "MATETE",
+                "county_id": 37,
+                "county": "KAKAMEGA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459be"
+                },
+                "subcounty_id": 252,
+                "name": "MATUNGU",
+                "county_id": 37,
+                "county": "KAKAMEGA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459bf"
+                },
+                "subcounty_id": 253,
+                "name": "MUMIAS EAST",
+                "county_id": 37,
+                "county": "KAKAMEGA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459c0"
+                },
+                "subcounty_id": 254,
+                "name": "MUMIAS WEST",
+                "county_id": 37,
+                "county": "KAKAMEGA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459c1"
+                },
+                "subcounty_id": 255,
+                "name": "NAVAKHOLO",
+                "county_id": 37,
+                "county": "KAKAMEGA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459c2"
+                },
+                "subcounty_id": 232,
+                "name": "BELGUT",
+                "county_id": 35,
+                "county": "KERICHO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459c3"
+                },
+                "subcounty_id": 233,
+                "name": "BURETI",
+                "county_id": 35,
+                "county": "KERICHO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459c4"
+                },
+                "subcounty_id": 234,
+                "name": "KERICHO EAST",
+                "county_id": 35,
+                "county": "KERICHO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459c5"
+                },
+                "subcounty_id": 235,
+                "name": "KIPKELION",
+                "county_id": 35,
+                "county": "KERICHO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459c6"
+                },
+                "subcounty_id": 236,
+                "name": "LONDIANI",
+                "county_id": 35,
+                "county": "KERICHO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459c7"
+                },
+                "subcounty_id": 237,
+                "name": "SOIN SIGOWET",
+                "county_id": 35,
+                "county": "KERICHO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459c8"
+                },
+                "subcounty_id": 3507,
+                "name": "Tinderet Forest",
+                "county_id": 35,
+                "county": "KERICHO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459c9"
+                },
+                "subcounty_id": 3508,
+                "name": "KIPKELION WEST",
+                "county_id": 35,
+                "county": "KERICHO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459ca"
+                },
+                "subcounty_id": 3509,
+                "name": "AINAMOI",
+                "county_id": 35,
+                "county": "KERICHO"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459cb"
+                },
+                "subcounty_id": 147,
+                "name": "GATUNDU NORTH",
+                "county_id": 22,
+                "county": "KIAMBU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459cc"
+                },
+                "subcounty_id": 148,
+                "name": "GATUNDU SOUTH",
+                "county_id": 22,
+                "county": "KIAMBU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459cd"
+                },
+                "subcounty_id": 149,
+                "name": "GITHUNGURI",
+                "county_id": 22,
+                "county": "KIAMBU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459ce"
+                },
+                "subcounty_id": 150,
+                "name": "JUJA",
+                "county_id": 22,
+                "county": "KIAMBU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459cf"
+                },
+                "subcounty_id": 151,
+                "name": "KABETE",
+                "county_id": 22,
+                "county": "KIAMBU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459d0"
+                },
+                "subcounty_id": 152,
+                "name": "KIAMBAA",
+                "county_id": 22,
+                "county": "KIAMBU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459d1"
+                },
+                "subcounty_id": 153,
+                "name": "KIAMBU",
+                "county_id": 22,
+                "county": "KIAMBU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459d2"
+                },
+                "subcounty_id": 154,
+                "name": "KIKUYU",
+                "county_id": 22,
+                "county": "KIAMBU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459d3"
+                },
+                "subcounty_id": 155,
+                "name": "LARI",
+                "county_id": 22,
+                "county": "KIAMBU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459d4"
+                },
+                "subcounty_id": 156,
+                "name": "LIMURU",
+                "county_id": 22,
+                "county": "KIAMBU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459d5"
+                },
+                "subcounty_id": 157,
+                "name": "RUIRU",
+                "county_id": 22,
+                "county": "KIAMBU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459d6"
+                },
+                "subcounty_id": 158,
+                "name": "THIKA EAST",
+                "county_id": 22,
+                "county": "KIAMBU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459d7"
+                },
+                "subcounty_id": 159,
+                "name": "THIKA WEST",
+                "county_id": 22,
+                "county": "KIAMBU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459d8"
+                },
+                "subcounty_id": 12,
+                "name": "CHONYI",
+                "county_id": 3,
+                "county": "KILIFI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459d9"
+                },
+                "subcounty_id": 13,
+                "name": "GANZE",
+                "county_id": 3,
+                "county": "KILIFI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459da"
+                },
+                "subcounty_id": 14,
+                "name": "KALOLENI",
+                "county_id": 3,
+                "county": "KILIFI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459db"
+                },
+                "subcounty_id": 15,
+                "name": "KAUMA",
+                "county_id": 3,
+                "county": "KILIFI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459dc"
+                },
+                "subcounty_id": 16,
+                "name": "KILIFI NORTH",
+                "county_id": 3,
+                "county": "KILIFI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459dd"
+                },
+                "subcounty_id": 17,
+                "name": "KILIFI SOUTH",
+                "county_id": 3,
+                "county": "KILIFI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459de"
+                },
+                "subcounty_id": 18,
+                "name": "MAGARINI",
+                "county_id": 3,
+                "county": "KILIFI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459df"
+                },
+                "subcounty_id": 19,
+                "name": "MALINDI",
+                "county_id": 3,
+                "county": "KILIFI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459e0"
+                },
+                "subcounty_id": 20,
+                "name": "RABAI",
+                "county_id": 3,
+                "county": "KILIFI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459e1"
+                },
+                "subcounty_id": 134,
+                "name": "KIRINYAGA CENTRAL",
+                "county_id": 20,
+                "county": "KIRINYAGA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459e2"
+                },
+                "subcounty_id": 135,
+                "name": "KIRINYAGA EAST",
+                "county_id": 20,
+                "county": "KIRINYAGA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459e3"
+                },
+                "subcounty_id": 136,
+                "name": "KIRINYAGA WEST",
+                "county_id": 20,
+                "county": "KIRINYAGA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459e4"
+                },
+                "subcounty_id": 137,
+                "name": "MWEA EAST",
+                "county_id": 20,
+                "county": "KIRINYAGA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459e5"
+                },
+                "subcounty_id": 138,
+                "name": "MWEA WEST",
+                "county_id": 20,
+                "county": "KIRINYAGA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459e6"
+                },
+                "subcounty_id": 308,
+                "name": "ETAGO",
+                "county_id": 45,
+                "county": "KISII"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459e7"
+                },
+                "subcounty_id": 309,
+                "name": "GUCHA",
+                "county_id": 45,
+                "county": "KISII"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459e8"
+                },
+                "subcounty_id": 310,
+                "name": "GUCHA SOUTH",
+                "county_id": 45,
+                "county": "KISII"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459e9"
+                },
+                "subcounty_id": 311,
+                "name": "KENYENYA",
+                "county_id": 45,
+                "county": "KISII"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459ea"
+                },
+                "subcounty_id": 312,
+                "name": "KISII CENTRAL",
+                "county_id": 45,
+                "county": "KISII"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459eb"
+                },
+                "subcounty_id": 313,
+                "name": "KISII SOUTH",
+                "county_id": 45,
+                "county": "KISII"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459ec"
+                },
+                "subcounty_id": 314,
+                "name": "KITUTU CENTRAL",
+                "county_id": 45,
+                "county": "KISII"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459ed"
+                },
+                "subcounty_id": 315,
+                "name": "MARANI",
+                "county_id": 45,
+                "county": "KISII"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459ee"
+                },
+                "subcounty_id": 316,
+                "name": "MASABA SOUTH",
+                "county_id": 45,
+                "county": "KISII"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459ef"
+                },
+                "subcounty_id": 317,
+                "name": "NYAMACHE",
+                "county_id": 45,
+                "county": "KISII"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459f0"
+                },
+                "subcounty_id": 318,
+                "name": "SAMETA",
+                "county_id": 45,
+                "county": "KISII"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459f1"
+                },
+                "subcounty_id": 285,
+                "name": "KISUMU EAST",
+                "county_id": 42,
+                "county": "KISUMU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459f2"
+                },
+                "subcounty_id": 286,
+                "name": "KISUMU CENTRAL",
+                "county_id": 42,
+                "county": "KISUMU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459f3"
+                },
+                "subcounty_id": 287,
+                "name": "KISUMU WEST",
+                "county_id": 42,
+                "county": "KISUMU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459f4"
+                },
+                "subcounty_id": 288,
+                "name": "SEME",
+                "county_id": 42,
+                "county": "KISUMU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459f5"
+                },
+                "subcounty_id": 289,
+                "name": "MUHORONI",
+                "county_id": 42,
+                "county": "KISUMU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459f6"
+                },
+                "subcounty_id": 290,
+                "name": "NYANDO",
+                "county_id": 42,
+                "county": "KISUMU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459f7"
+                },
+                "subcounty_id": 291,
+                "name": "NYAKACH",
+                "county_id": 42,
+                "county": "KISUMU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459f8"
+                },
+                "subcounty_id": 83,
+                "name": "IKUTHA",
+                "county_id": 15,
+                "county": "KITUI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459f9"
+                },
+                "subcounty_id": 84,
+                "name": "KATULANI",
+                "county_id": 15,
+                "county": "KITUI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459fa"
+                },
+                "subcounty_id": 85,
+                "name": "KISASI",
+                "county_id": 15,
+                "county": "KITUI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459fb"
+                },
+                "subcounty_id": 86,
+                "name": "KITUI CENTRAL",
+                "county_id": 15,
+                "county": "KITUI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459fc"
+                },
+                "subcounty_id": 87,
+                "name": "KITUI WEST",
+                "county_id": 15,
+                "county": "KITUI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459fd"
+                },
+                "subcounty_id": 88,
+                "name": "KYUSO",
+                "county_id": 15,
+                "county": "KITUI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459fe"
+                },
+                "subcounty_id": 89,
+                "name": "LOWER YATTA",
+                "county_id": 15,
+                "county": "KITUI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f459ff"
+                },
+                "subcounty_id": 90,
+                "name": "MATINYANI",
+                "county_id": 15,
+                "county": "KITUI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a00"
+                },
+                "subcounty_id": 91,
+                "name": "MIGWANI",
+                "county_id": 15,
+                "county": "KITUI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a01"
+                },
+                "subcounty_id": 92,
+                "name": "MUMONI",
+                "county_id": 15,
+                "county": "KITUI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a02"
+                },
+                "subcounty_id": 93,
+                "name": "MUTITU",
+                "county_id": 15,
+                "county": "KITUI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a03"
+                },
+                "subcounty_id": 94,
+                "name": "MUTITU NORTH",
+                "county_id": 15,
+                "county": "KITUI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a04"
+                },
+                "subcounty_id": 95,
+                "name": "MUTOMO",
+                "county_id": 15,
+                "county": "KITUI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a05"
+                },
+                "subcounty_id": 96,
+                "name": "MWINGI CENTRAL",
+                "county_id": 15,
+                "county": "KITUI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a06"
+                },
+                "subcounty_id": 97,
+                "name": "MWINGI EAST",
+                "county_id": 15,
+                "county": "KITUI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a07"
+                },
+                "subcounty_id": 98,
+                "name": "NZAMBANI",
+                "county_id": 15,
+                "county": "KITUI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a08"
+                },
+                "subcounty_id": 99,
+                "name": "THAGICU",
+                "county_id": 15,
+                "county": "KITUI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a09"
+                },
+                "subcounty_id": 100,
+                "name": "TSEIKURU",
+                "county_id": 15,
+                "county": "KITUI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a0a"
+                },
+                "subcounty_id": 1519,
+                "name": "Mwingi North",
+                "county_id": 15,
+                "county": "KITUI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a0b"
+                },
+                "subcounty_id": 1520,
+                "name": "Mwingi West",
+                "county_id": 15,
+                "county": "KITUI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a0c"
+                },
+                "subcounty_id": 1521,
+                "name": "Kitui Rural",
+                "county_id": 15,
+                "county": "KITUI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a0d"
+                },
+                "subcounty_id": 1522,
+                "name": "Kitui East",
+                "county_id": 15,
+                "county": "KITUI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a0e"
+                },
+                "subcounty_id": 1523,
+                "name": "Kitui South",
+                "county_id": 15,
+                "county": "KITUI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a0f"
+                },
+                "subcounty_id": 7,
+                "name": "KINANGO",
+                "county_id": 2,
+                "county": "KWALE"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a10"
+                },
+                "subcounty_id": 8,
+                "name": "LUNGA LUNGA",
+                "county_id": 2,
+                "county": "KWALE"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a11"
+                },
+                "subcounty_id": 9,
+                "name": "MATUGA",
+                "county_id": 2,
+                "county": "KWALE"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a12"
+                },
+                "subcounty_id": 10,
+                "name": "MSAMBWENI",
+                "county_id": 2,
+                "county": "KWALE"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a13"
+                },
+                "subcounty_id": 11,
+                "name": "SAMBURU",
+                "county_id": 2,
+                "county": "KWALE"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a14"
+                },
+                "subcounty_id": 204,
+                "name": "LAIKIPIA CENTRAL",
+                "county_id": 31,
+                "county": "LAIKIPIA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a15"
+                },
+                "subcounty_id": 205,
+                "name": "LAIKIPIA EAST",
+                "county_id": 31,
+                "county": "LAIKIPIA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a16"
+                },
+                "subcounty_id": 206,
+                "name": "LAIKIPIA NORTH",
+                "county_id": 31,
+                "county": "LAIKIPIA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a17"
+                },
+                "subcounty_id": 207,
+                "name": "LAIKIPIA WEST",
+                "county_id": 31,
+                "county": "LAIKIPIA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a18"
+                },
+                "subcounty_id": 208,
+                "name": "NYAHURURU",
+                "county_id": 31,
+                "county": "LAIKIPIA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a19"
+                },
+                "subcounty_id": 24,
+                "name": "LAMU EAST",
+                "county_id": 5,
+                "county": "LAMU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a1a"
+                },
+                "subcounty_id": 25,
+                "name": "LAMU WEST",
+                "county_id": 5,
+                "county": "LAMU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a1b"
+                },
+                "subcounty_id": 101,
+                "name": "MAVOKO",
+                "county_id": 16,
+                "county": "MACHAKOS"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a1c"
+                },
+                "subcounty_id": 102,
+                "name": "KALAMA",
+                "county_id": 16,
+                "county": "MACHAKOS"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a1d"
+                },
+                "subcounty_id": 103,
+                "name": "KANGUNDO",
+                "county_id": 16,
+                "county": "MACHAKOS"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a1e"
+                },
+                "subcounty_id": 104,
+                "name": "KATHIANI",
+                "county_id": 16,
+                "county": "MACHAKOS"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a1f"
+                },
+                "subcounty_id": 105,
+                "name": "MACHAKOS TOWN",
+                "county_id": 16,
+                "county": "MACHAKOS"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a20"
+                },
+                "subcounty_id": 106,
+                "name": "MASINGA",
+                "county_id": 16,
+                "county": "MACHAKOS"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a21"
+                },
+                "subcounty_id": 107,
+                "name": "MATUNGULU",
+                "county_id": 16,
+                "county": "MACHAKOS"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a22"
+                },
+                "subcounty_id": 108,
+                "name": "MWALA",
+                "county_id": 16,
+                "county": "MACHAKOS"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a23"
+                },
+                "subcounty_id": 109,
+                "name": "YATTA",
+                "county_id": 16,
+                "county": "MACHAKOS"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a24"
+                },
+                "subcounty_id": 110,
+                "name": "KATHONZWENI",
+                "county_id": 17,
+                "county": "MAKUENI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a25"
+                },
+                "subcounty_id": 111,
+                "name": "KIBWEZI",
+                "county_id": 17,
+                "county": "MAKUENI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a26"
+                },
+                "subcounty_id": 112,
+                "name": "KILUNGU",
+                "county_id": 17,
+                "county": "MAKUENI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a27"
+                },
+                "subcounty_id": 113,
+                "name": "MAKINDU",
+                "county_id": 17,
+                "county": "MAKUENI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a28"
+                },
+                "subcounty_id": 114,
+                "name": "MAKUENI",
+                "county_id": 17,
+                "county": "MAKUENI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a29"
+                },
+                "subcounty_id": 115,
+                "name": "MBOONI EAST",
+                "county_id": 17,
+                "county": "MAKUENI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a2a"
+                },
+                "subcounty_id": 116,
+                "name": "MBOONI WEST",
+                "county_id": 17,
+                "county": "MAKUENI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a2b"
+                },
+                "subcounty_id": 117,
+                "name": "MUKAA",
+                "county_id": 17,
+                "county": "MAKUENI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a2c"
+                },
+                "subcounty_id": 118,
+                "name": "NZAUI",
+                "county_id": 17,
+                "county": "MAKUENI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a2d"
+                },
+                "subcounty_id": 45,
+                "name": "MANDERA WEST",
+                "county_id": 9,
+                "county": "MANDERA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a2e"
+                },
+                "subcounty_id": 46,
+                "name": "BANISA",
+                "county_id": 9,
+                "county": "MANDERA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a2f"
+                },
+                "subcounty_id": 47,
+                "name": "KUTULO",
+                "county_id": 9,
+                "county": "MANDERA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a30"
+                },
+                "subcounty_id": 48,
+                "name": "LAFEY",
+                "county_id": 9,
+                "county": "MANDERA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a31"
+                },
+                "subcounty_id": 49,
+                "name": "MANDERA CENTRAL",
+                "county_id": 9,
+                "county": "MANDERA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a32"
+                },
+                "subcounty_id": 50,
+                "name": "MANDERA EAST",
+                "county_id": 9,
+                "county": "MANDERA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a33"
+                },
+                "subcounty_id": 51,
+                "name": "MANDERA NORTH",
+                "county_id": 9,
+                "county": "MANDERA"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a34"
+                },
+                "subcounty_id": 52,
+                "name": "00",
+                "county_id": 10,
+                "county": "MARSABIT"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a35"
+                },
+                "subcounty_id": 53,
+                "name": "Saku",
+                "county_id": 10,
+                "county": "MARSABIT"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a36"
+                },
+                "subcounty_id": 54,
+                "name": "001",
+                "county_id": 10,
+                "county": "MARSABIT"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a37"
+                },
+                "subcounty_id": 55,
+                "name": "LAISAMIS",
+                "county_id": 10,
+                "county": "MARSABIT"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a38"
+                },
+                "subcounty_id": 56,
+                "name": "MOYALE",
+                "county_id": 10,
+                "county": "MARSABIT"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a39"
+                },
+                "subcounty_id": 57,
+                "name": "NORTH HORR",
+                "county_id": 10,
+                "county": "MARSABIT"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a3a"
+                },
+                "subcounty_id": 58,
+                "name": "002",
+                "county_id": 10,
+                "county": "MARSABIT"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a3b"
+                },
+                "subcounty_id": 62,
+                "name": "BUURI EAST",
+                "county_id": 12,
+                "county": "MERU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a3c"
+                },
+                "subcounty_id": 63,
+                "name": "BUURI WEST",
+                "county_id": 12,
+                "county": "MERU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a3d"
+                },
+                "subcounty_id": 64,
+                "name": "IGEMBE CENTRAL",
+                "county_id": 12,
+                "county": "MERU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a3e"
+                },
+                "subcounty_id": 65,
+                "name": "IGEMBE NORTH",
+                "county_id": 12,
+                "county": "MERU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a3f"
+                },
+                "subcounty_id": 66,
+                "name": "IGEMBE SOUTH",
+                "county_id": 12,
+                "county": "MERU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a40"
+                },
+                "subcounty_id": 67,
+                "name": "IMENTI NORTH",
+                "county_id": 12,
+                "county": "MERU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a41"
+                },
+                "subcounty_id": 68,
+                "name": "IMENTI SOUTH",
+                "county_id": 12,
+                "county": "MERU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a42"
+                },
+                "subcounty_id": 69,
+                "name": "MERU CENTRAL",
+                "county_id": 12,
+                "county": "MERU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a43"
+                },
+                "subcounty_id": 70,
+                "name": "TIGANIA CENTRAL",
+                "county_id": 12,
+                "county": "MERU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a44"
+                },
+                "subcounty_id": 71,
+                "name": "TIGANIA EAST",
+                "county_id": 12,
+                "county": "MERU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a45"
+                },
+                "subcounty_id": 72,
+                "name": "TIGANIA WEST",
+                "county_id": 12,
+                "county": "MERU"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a46"
+                },
+                "subcounty_id": 300,
+                "name": "AWENDO",
+                "county_id": 44,
+                "county": "MIGORI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a47"
+                },
+                "subcounty_id": 301,
+                "name": "KURIA EAST",
+                "county_id": 44,
+                "county": "MIGORI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f45a48"
+                },
+                "subcounty_id": 302,
+                "name": "KURIA WEST",
+                "county_id": 44,
+                "county": "MIGORI"
+              },
+              {
+                "_id": {
+                  "$oid": "6734b3255b3e453357f4
+
+
+                  

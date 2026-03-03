@@ -1,0 +1,77 @@
+const APP_COLOR = "#00963a";
+const APP_COLOR_300 = "#72ce85";
+const APP_COLOR_200 = "#9cdba8";
+const APP_COLOR_100 = "#c3e9ca";
+const APP_COLOR_50 = "#dcf2e0";
+const APP_COLOR_500 = "#22b84f";
+const APP_COLOR_600 = "#16a845";
+const APP_COLOR_700 = APP_COLOR;
+const APP_COLOR_400 = "#4ec36a";
+
+const APP_COLOR_800 = "#00852e";
+const APP_COLOR_900 = "#006516";
+
+const PRIMARY_COLOR = "black";
+const PRIMARY_COLOR_800 = "#504f4d";
+const PRIMARY_COLOR_700 = "#706f6d";
+const PRIMARY_COLOR_600 = "#858482";
+const DARK_MODE_CONTAINER = "#1E1E1E";
+const DARK_MODE_view = "#303238";
+const DARK_MODE_view_disabled = "#222326";
+
+// 282c34
+// 1b1b1d
+
+const PRIMARY_COLOR_500 = "#afaeac";
+const PRIMARY_COLOR_300 = "#d4d3d0";
+const PRIMARY_COLOR_200 = "#e5e4e2";
+const PRIMARY_COLOR_100 = "#f0efed";
+const PRIMARY_COLOR_50 = "#f9f8f5";
+
+const OFFLINE_DATA = ["@USER_DATA", "@OFFLINE_UTILS", "@OFFLINE_TOKEN","@USER_DATA_2","@USER_DATA_3"];
+const WHITE_COLOR = "white";
+
+const GRAY_COLOR_ONE = "#333333";
+const GRAY_COLOR = "#333333";
+const GRAY_COLOR_THREE = "rgba(0,0,0,.4)";
+const GRAY_COLOR_FOUR = "rgba(0,0,0,.3)";
+
+
+const BLACK_COLOR = "#000000";
+
+
+
+
+
+export {
+  GRAY_COLOR_FOUR,
+  DARK_MODE_CONTAINER,
+  DARK_MODE_view,
+  GRAY_COLOR_THREE,
+  APP_COLOR,
+  OFFLINE_DATA,
+  PRIMARY_COLOR,
+  GRAY_COLOR_ONE,
+  BLACK_COLOR,
+  GRAY_COLOR,
+  WHITE_COLOR,
+  APP_COLOR_300,
+  APP_COLOR_200,
+  APP_COLOR_100,
+  APP_COLOR_50,
+  APP_COLOR_500,
+  APP_COLOR_600,
+  APP_COLOR_700,
+  PRIMARY_COLOR_800,
+  PRIMARY_COLOR_700,
+  PRIMARY_COLOR_600,
+  PRIMARY_COLOR_500,
+  PRIMARY_COLOR_100,
+  PRIMARY_COLOR_200,
+  PRIMARY_COLOR_300,
+  PRIMARY_COLOR_50,
+  APP_COLOR_900,
+  APP_COLOR_800,APP_COLOR_400,DARK_MODE_view_disabled
+};
+
+

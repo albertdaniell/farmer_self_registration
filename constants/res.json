@@ -1,0 +1,10 @@
+query by country_code
+
+GET request url/data/?county_code=KE
+{
+  
+    "universities": [{}, {},{}],
+    "private_sectors":[{},{}],
+    ....
+  
+}
